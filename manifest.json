@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Facebook Stay v4 – Giả Lập Hoạt Động",
-  "version": "4.0.0",
+  "name": "Facebook Stay v1 – Giả Lập Hoạt Động",
+  "version": "1.0.0",
   "description": "Giả lập hoạt động người dùng khi bạn rời tab, Facebook không biết bạn đã đi.",
   "permissions": ["tabs"],
   "host_permissions": [

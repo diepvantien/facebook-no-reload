@@ -1,8 +1,8 @@
-# Facebook Stay v4 – Giả Lập Hoạt Động
+# Facebook Stay v1 – Giả Lập Hoạt Động
 
 [![Download Zip](https://img.shields.io/badge/Download-ZIP-blue?style=for-the-badge&logo=github)](https://github.com/diepvantien/facebook-no-reload/archive/refs/heads/main.zip)
 
-**Facebook Stay v4 – Giả Lập Hoạt Động** là một tiện ích mở rộng (Extension) cho trình duyệt Chromium (Chrome, Edge, Brave, v.v.). Tiện ích này giúp bạn giữ trạng thái hoạt động trên Facebook ngay cả khi bạn chuyển sang tab khác hoặc thu nhỏ cửa sổ. Nó giả lập các hoạt động của người dùng để Facebook không biết bạn đã rời đi, từ đó ngăn chặn việc tải lại trang (reload) hoặc làm mới dòng thời gian một cách không mong muốn khi bạn quay lại.
+**Facebook Stay v1 – Giả Lập Hoạt Động** là một tiện ích mở rộng (Extension) cho trình duyệt Chromium (Chrome, Edge, Brave, v.v.). Tiện ích này giúp bạn giữ trạng thái hoạt động trên Facebook ngay cả khi bạn chuyển sang tab khác hoặc thu nhỏ cửa sổ. Nó giả lập các hoạt động của người dùng để Facebook không biết bạn đã rời đi, từ đó ngăn chặn việc tải lại trang (reload) hoặc làm mới dòng thời gian một cách không mong muốn khi bạn quay lại.
 
 ## Tính năng nổi bật
 
