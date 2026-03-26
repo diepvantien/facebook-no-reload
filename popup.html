@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Facebook Stay</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --blue: #1877F2; --green: #22c55e; --bg: #f0f4ff;
+      --card: #fff; --text: #0f172a; --muted: #64748b; --border: #dde4f0;
+    }
+    body { font-family: 'Be Vietnam Pro', sans-serif; background: var(--bg); color: var(--text); width: 300px; user-select: none; }
+    .header { background: var(--blue); padding: 16px 18px; display: flex; align-items: center; gap: 10px; }
+    .header-icon { width: 36px; height: 36px; background: #fff; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .header-text h1 { font-size: 15px; font-weight: 700; color: #fff; }
+    .header-text p  { font-size: 11px; color: rgba(255,255,255,.7); margin-top: 2px; }
+
+    .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; }
+
+    .pill { display: flex; align-items: center; gap: 8px; border-radius: 999px; padding: 6px 14px; width: fit-content; }
+    .pill.active   { background: #e8fdf1; border: 1.5px solid #86efac; }
+    .pill.inactive { background: #f1f5f9; border: 1.5px solid #cbd5e1; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .dot.green { background: var(--green); animation: pulse 2s infinite; }
+    .dot.gray  { background: #94a3b8; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(.8)} }
+    .pill span { font-size: 12px; font-weight: 600; }
+    .pill.active   span { color: #15803d; }
+    .pill.inactive span { color: #475569; }
+
+    .card { background: var(--card); border: 1.5px solid var(--border); border-radius: 14px; padding: 12px 14px; }
+    .card-label { font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+    .card-value { font-size: 28px; font-weight: 700; color: var(--blue); }
+    .card-sub   { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    .steps { display: flex; flex-direction: column; gap: 6px; }
+    .step  { display: flex; gap: 8px; background: var(--card); border: 1.5px solid var(--border); border-radius: 10px; padding: 8px 10px; }
+    .step-icon { font-size: 15px; flex-shrink: 0; }
+    .step-text { font-size: 12px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-icon">🎭</div>
+    <div class="header-text">
+      <h1>Facebook Stay v4</h1>
+      <p>Giả lập hoạt động khi bạn rời tab</p>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="pill inactive" id="status-pill">
+      <div class="dot gray" id="status-dot"></div>
+      <span id="status-text">Đang kiểm tra...</span>
+    </div>
+
+    <div class="card">
+      <div class="card-label">Chu kỳ kích hoạt tiếp theo</div>
+      <div class="card-value" id="next-tick">—</div>
+      <div class="card-sub">giả scroll ±20px + mousemove</div>
+    </div>
+
+    <div class="steps">
+      <div class="step"><div class="step-icon">🙈</div><div class="step-text">Khi bạn chuyển sang tab khác, vòng lặp <b>giả lập hoạt động</b> tự bắt đầu</div></div>
+      <div class="step"><div class="step-icon">🖱️</div><div class="step-text">Mỗi <b>28 giây</b>: scroll ±20px + gửi sự kiện chuột giả → Facebook nghĩ bạn vẫn đang lướt</div></div>
+      <div class="step"><div class="step-icon">🔙</div><div class="step-text">Khi quay lại: scroll được <b>phục hồi</b> đúng vị trí bạn đã rời</div></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
